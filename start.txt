@@ -1,0 +1,4 @@
+cd LinuxSecuritySystem
+.\venv\Scripts\activate
+source venv/Scripts/activate // For gitbash terminal
+python main.py
